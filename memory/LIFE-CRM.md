@@ -1,7 +1,7 @@
 # Life CRM — Current State
 
-Last updated: 2026-12-13
-Last scan: 2026-12-13 (weekly)
+Last updated: 2026-12-20
+Last scan: 2026-12-20 (weekly)
 Total items: 37
 
 ## Housing
@@ -20,7 +20,7 @@ Total items: 37
 | Replit Core | 2026-05-10 | $21.78/mo | HIGH | confirmed |
 | WeTransfer Ultimate | 2026-05-28 | $25.00/mo | HIGH | inferred |
 | ChatGPT Go Subscription | 2026-07-08 | $8.71/mo | HIGH | inferred |
-| Calendly Standard Subscription | 2026-12-18 | $13.07/mo | HIGH | confirmed |
+| Calendly Standard Subscription | 2027-01-18 | $13.07/mo | LOW | confirmed |
 | Chase Sapphire Preferred — Credit Card Payment | 2026-12-13 | $2,338.46 | HIGH | confirmed |
 | Claude Pro Subscription | 2027-01-05 | $20.00/mo | HIGH | confirmed |
 | Microsoft 365 | — | $0.00 | LOW | inferred |
@@ -31,7 +31,7 @@ Total items: 37
 **Replit notes:** $20.00 base + NY tax $1.78. Receipts #2960-7920 (Mar 6) and #2327-6503 (Apr 6). Expiration notice May 3, 2026: expired May 10, 2026. 100% of Credits used as of May 7, 2026 — renew or cancel.
 **WeTransfer notes:** Trial started Jan 27; first charge Feb 3, 2026. No renewal receipts in inbox — verify still active at wetransfer.com. Due date May 28 has passed — OVERDUE. Verify at wetransfer.com and update payment if needed.
 **ChatGPT Go notes:** Subscribed Jun 8, 2026. Order sub_1TgFLtC6h1nxGoI3YQL9iTmC. $8.00 base + $0.71 NY tax = $8.71/mo. Auto-renews monthly. Last known due Jul 8, 2026 — no receipts seen since. Verify renewal at chatgpt.com/account/manage.
-**Calendly notes:** $12.00 base + NY tax $1.07 = $13.07/mo. Receipts #2490-7287 (Mar 18), #2927-5599 (Apr 18), #2833-2032 (May 18), #2155-1210 (Jun 18, Invoice XGNHKCRD-0004), #2333-7719 (Jul 18, 2026, Invoice XGNHKCRD-0005). Billing Jul 18–Aug 18, 2026. **Aug 18, Sep 18, Oct 18, Nov 18 renewals have passed — no receipts in inbox.** ⚠️ **Dec 18 renewal due in 5 days (HIGH urgency).** Verify at calendly.com. Via Visa ...7544.
+**Calendly notes:** **Dec 18, 2026 renewal PAID — receipt #2273-5089 received Dec 18.** Next renewal Jan 18, 2027. $12.00 base + NY tax $1.07 = $13.07/mo. Receipts #2490-7287 (Mar 18), #2927-5599 (Apr 18), #2833-2032 (May 18), #2155-1210 (Jun 18, Invoice XGNHKCRD-0004), #2333-7719 (Jul 18, 2026, Invoice XGNHKCRD-0005). Billing Jul 18–Aug 18, 2026. **Aug 18, Sep 18, Oct 18, Nov 18 renewals have passed — no receipts in inbox.** ⚠️ **Dec 18 renewal due in 5 days (HIGH urgency).** Verify at calendly.com. Via Visa ...7544.
 **Chase Sapphire notes:** Account ...7544. Last known statement Aug 3, 2026: balance $2,338.46. Autopay scheduled for Aug 13, 2026. **Sep, Oct, Nov, Dec 2026 statements expected but no emails seen — autopay status unknown.** ⚠️ **Dec 13 projected autopay TODAY.** Verify at chase.com.
 **Claude Pro notes:** Receipt #2391-4215-6212, Invoice DNXKCNJP-0034 (Aug 5, 2026, $20.00). Auto-renewed Aug 5. **Sep 5, Oct 5, Nov 5, Dec 5 renewals expected but no receipts in inbox.** Next projected renewal Jan 5, 2027. Via Stripe Link. Urgency: HIGH (multiple months unconfirmed).
 **Microsoft 365 notes:** Invoice G156962197. Billing period Apr 6–Apr 30, 2026. Amount $0.00. Billed May 9, 2026. Zero-charge Microsoft account. Verify what service this covers at account.microsoft.com.
@@ -47,16 +47,16 @@ Total items: 37
 | Hand in Hand Rehabilitation OT | — | — | LOW | confirmed |
 | Lenox Hill — Medical Copay | — | $50.00 | LOW | inferred |
 | Mount Sinai — Appointment with Saad Chaudhary MD | — | — | LOW | inferred |
-| Mount Sinai — Overdue Balance | overdue | $50.00 | HIGH | inferred |
-| MindClear Integrative Psychotherapy — Daniel Solti Psy.D. | — | — | LOW | inferred |
+| Mount Sinai — Overdue Balance | overdue | $50.00 | HIGH | confirmed |
+| MindClear Integrative Psychotherapy — Daniel Solti Psy.D. | — | — | LOW | confirmed |
 
 **Gusto Benefits notes:** OVERDUE — Deadline was May 21, 2026. Gusto sent reminder May 20. Must enroll in or waive Reejig employer health benefits at app.gusto.com. Coverage starts May 1, 2026. Deadline has passed — complete immediately or confirm status.
 **Mount Sinai Joseph Bax notes:** Appointments with Joseph Bax, DO: Jun 30 at 8:30 AM EDT, Jul 1 at 8:45 AM EDT, and Jul 29 at 3:45 PM EDT (reminder email received Jul 28, 2026). Ongoing appointments — verify if follow-up scheduled at mychart.mountsinai.org.
 **Hand in Hand notes:** 153 E 87th St 1A, NYC 10128. (212) 472-1000. Multiple appointment reminders Feb–Mar 2026. Ongoing OT treatment.
 **Lenox Hill notes:** ImaginePay receipt. $50.00 copay paid 6/16/2026. Provider: Lenox Hill @ E 66th Street. Reference #6653472020260616. One-time copay — verify if recurring appointments expected.
 **Mount Sinai Saad Chaudhary notes:** Appointment reminder received Jul 9, 2026. Appointment: Jul 9 at 3:30 PM EDT with Saad Chaudhary, MD. New doctor — appointment has passed. Verify if follow-up or recurring appointments expected at mychart.mountsinai.org.
-**Mount Sinai Overdue Balance notes:** $50.00 overdue balance per Mount Sinai Health System email Dec 7, 2026. Account ending 7545. Likely copay from Joseph Bax DO or Saad Chaudhary MD. Pay at mychart.mountsinai.org or call 212-987-3100. FSA/HSA eligible.
-**MindClear notes:** Dr. Daniel Solti, Psy.D. MindClear Integrative Psychotherapy. Video appointments via SimplePractice. Invoice sent for Dec 9, 2026 session (amount in PDF attachment). Contact: noelhunter@mindclearpsychotherapy.com, (212) 547-9853. Recurring mental health provider — first seen Dec 2026.
+**Mount Sinai Overdue Balance notes:** Second overdue notice received Dec 14, 2026 (still $50.00 unpaid). $50.00 overdue balance per Mount Sinai Health System email Dec 7, 2026. Account ending 7545. Likely copay from Joseph Bax DO or Saad Chaudhary MD. Pay at mychart.mountsinai.org or call 212-987-3100. FSA/HSA eligible.
+**MindClear notes:** Recurrence confirmed: invoices for Dec 9 and Dec 16 sessions, appointment/document reminders for Wed Dec 16 (complete intake documents in SimplePractice portal). Appears weekly on Wednesdays. Dr. Daniel Solti, Psy.D. MindClear Integrative Psychotherapy. Video appointments via SimplePractice. Invoice sent for Dec 9, 2026 session (amount in PDF attachment). Contact: noelhunter@mindclearpsychotherapy.com, (212) 547-9853. Recurring mental health provider — first seen Dec 2026.
 
 ## Social & Plans
 
