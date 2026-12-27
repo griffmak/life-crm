@@ -1,8 +1,8 @@
 # Life CRM — Current State
 
-Last updated: 2026-12-20
-Last scan: 2026-12-20 (weekly)
-Total items: 37
+Last updated: 2026-12-27
+Last scan: 2026-12-27 (weekly)
+Total items: 38
 
 ## Housing
 
@@ -55,7 +55,7 @@ Total items: 37
 **Hand in Hand notes:** 153 E 87th St 1A, NYC 10128. (212) 472-1000. Multiple appointment reminders Feb–Mar 2026. Ongoing OT treatment.
 **Lenox Hill notes:** ImaginePay receipt. $50.00 copay paid 6/16/2026. Provider: Lenox Hill @ E 66th Street. Reference #6653472020260616. One-time copay — verify if recurring appointments expected.
 **Mount Sinai Saad Chaudhary notes:** Appointment reminder received Jul 9, 2026. Appointment: Jul 9 at 3:30 PM EDT with Saad Chaudhary, MD. New doctor — appointment has passed. Verify if follow-up or recurring appointments expected at mychart.mountsinai.org.
-**Mount Sinai Overdue Balance notes:** Second overdue notice received Dec 14, 2026 (still $50.00 unpaid). $50.00 overdue balance per Mount Sinai Health System email Dec 7, 2026. Account ending 7545. Likely copay from Joseph Bax DO or Saad Chaudhary MD. Pay at mychart.mountsinai.org or call 212-987-3100. FSA/HSA eligible.
+**Mount Sinai Overdue Balance notes:** Third overdue notice received Dec 21, 2026 (still $50.00 unpaid). Second overdue notice received Dec 14, 2026 (still $50.00 unpaid). $50.00 overdue balance per Mount Sinai Health System email Dec 7, 2026. Account ending 7545. Likely copay from Joseph Bax DO or Saad Chaudhary MD. Pay at mychart.mountsinai.org or call 212-987-3100. FSA/HSA eligible.
 **MindClear notes:** Recurrence confirmed: invoices for Dec 9 and Dec 16 sessions, appointment/document reminders for Wed Dec 16 (complete intake documents in SimplePractice portal). Appears weekly on Wednesdays. Dr. Daniel Solti, Psy.D. MindClear Integrative Psychotherapy. Video appointments via SimplePractice. Invoice sent for Dec 9, 2026 session (amount in PDF attachment). Contact: noelhunter@mindclearpsychotherapy.com, (212) 547-9853. Recurring mental health provider — first seen Dec 2026.
 
 ## Social & Plans
@@ -64,11 +64,13 @@ Total items: 37
 |------|----------|--------|---------|------------|
 | FlixBus — Split to Dubrovnik | 2026-08-10 | — | HIGH | inferred |
 | Spider-Man: Brand New Day — Movie Tickets | 2026-07-31 | $129.00 | LOW | inferred |
+| JetBlue Trip JFK↔SFO (conf HBZORL) | 2026-12-27 | — | HIGH | inferred |
 | text Avery | 2025-05-12 | — | LOW | confirmed |
 | Volo Sports Soccer — May 2026 | — | — | LOW | confirmed |
 
 **FlixBus notes:** Trip date Aug 10, 2026 (PAST — verify attended). FlixBus booking #3382345509. Departure: Split bus station 08:30 AM, Arrival: Dubrovnik bus station 12:35 PM. Bus #974. Passengers: Griffin Maklansky (seat 8B) and Ava Oaborn (seat 8A). People: Ava Oaborn.
 **Spider-Man notes:** 5 adult tickets. Spider-Man: Brand New Day (2026), 2h 25m. Friday Jul 31, 2026 at 8:30 PM. Regal Union Square ScreenX & 4DX, 850 Broadway, New York NY 10003. Reserved Seating: G3, G4, G5, G6, G7. Confirmation #WMBB9H4 (Fandango). Total $129.00 paid via Visa ...7544 Jul 16, 2026. **Event date (Jul 31) has passed** — mark done when confirmed attended.
+**JetBlue notes:** Booking confirmation email Dec 21, 2026 (JetBlue Vacations package). Flight 1515 JFK→SFO Mon Dec 21 6:30am; Flight 416 SFO→JFK Sun Dec 27 10:25am–6:59pm. Return is today — trip ends; verify and archive. Cost not shown in email.
 **Volo Soccer notes:** Soccer (7v7 Coed) - Sunday - Seward Park (LES) - May 2026. Registration confirmed Apr 26, 2026.
 **Avery note:** Due date 2025-05-12 appears stale — verify if still relevant.
 
